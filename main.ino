@@ -457,15 +457,7 @@ void drawUI() {
     display.setCursor(0, 0);
     display.println("Pomodoro");
 
-    // If we are temporarily showing deep-focus context message, show it
-    if (showMessageUntil > millis()) {
-      display.setTextSize(1);
-      display.setCursor(0, 14);
-      display.println("Deep Focus: 50 min");
-      display.setCursor(0, 26);
-      display.println("Locked mode. Long-press to abort.");
-      // still draw timer below
-    }
+    // See README for Deep Focus mode details
 
     unsigned long duration = currentDuration;
 
