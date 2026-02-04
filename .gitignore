@@ -1,0 +1,19 @@
+# Sensitive configuration
+config.h
+
+# Arduino/PlatformIO build artifacts
+.pio/
+.pioenvs/
+.piolibdeps/
+build/
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
